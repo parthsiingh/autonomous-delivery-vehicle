@@ -1,0 +1,94 @@
+{
+  "seed": 42,
+  "demonstrations": 35,
+  "demonstration_successes": 35,
+  "demonstration_transitions": 7013,
+  "imitation_epochs": 100,
+  "warm_start": {
+    "episodes": 12,
+    "success_rate": 1.0,
+    "collisions": 0,
+    "off_road": 0,
+    "stagnation": 0,
+    "timeout": 0,
+    "mean_reward": 148.80375582214353,
+    "mean_steps": 207.25
+  },
+  "timesteps": 6000,
+  "gradient_updates": 6000,
+  "continued_imitation": true,
+  "evaluations": [
+    {
+      "timesteps": 1000,
+      "updates": 999,
+      "episodes": 12,
+      "success_rate": 1.0,
+      "collisions": 0,
+      "off_road": 0,
+      "stagnation": 0,
+      "timeout": 0,
+      "mean_reward": 149.62293500527167,
+      "mean_steps": 189.16666666666666
+    },
+    {
+      "timesteps": 2000,
+      "updates": 1999,
+      "episodes": 12,
+      "success_rate": 1.0,
+      "collisions": 0,
+      "off_road": 0,
+      "stagnation": 0,
+      "timeout": 0,
+      "mean_reward": 149.47293651758474,
+      "mean_steps": 196.83333333333334
+    },
+    {
+      "timesteps": 3000,
+      "updates": 2999,
+      "episodes": 12,
+      "success_rate": 1.0,
+      "collisions": 0,
+      "off_road": 0,
+      "stagnation": 0,
+      "timeout": 0,
+      "mean_reward": 149.10713741699848,
+      "mean_steps": 200.83333333333334
+    },
+    {
+      "timesteps": 4000,
+      "updates": 3999,
+      "episodes": 12,
+      "success_rate": 1.0,
+      "collisions": 0,
+      "off_road": 0,
+      "stagnation": 0,
+      "timeout": 0,
+      "mean_reward": 149.40064565344983,
+      "mean_steps": 197.16666666666666
+    },
+    {
+      "timesteps": 5000,
+      "updates": 4999,
+      "episodes": 12,
+      "success_rate": 1.0,
+      "collisions": 0,
+      "off_road": 0,
+      "stagnation": 0,
+      "timeout": 0,
+      "mean_reward": 149.5982332893909,
+      "mean_steps": 191.5
+    },
+    {
+      "timesteps": 6000,
+      "updates": 6000,
+      "episodes": 12,
+      "success_rate": 1.0,
+      "collisions": 0,
+      "off_road": 0,
+      "stagnation": 0,
+      "timeout": 0,
+      "mean_reward": 148.91627939528243,
+      "mean_steps": 205.83333333333334
+    }
+  ]
+}

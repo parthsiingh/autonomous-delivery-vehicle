@@ -1,0 +1,93 @@
+{
+  "seed": 42,
+  "demonstrations": 35,
+  "demonstration_successes": 35,
+  "demonstration_transitions": 7013,
+  "imitation_epochs": 100,
+  "warm_start": {
+    "episodes": 12,
+    "success_rate": 1.0,
+    "collisions": 0,
+    "off_road": 0,
+    "stagnation": 0,
+    "timeout": 0,
+    "mean_reward": 148.80375582214353,
+    "mean_steps": 207.25
+  },
+  "timesteps": 6000,
+  "gradient_updates": 6000,
+  "evaluations": [
+    {
+      "timesteps": 1000,
+      "updates": 999,
+      "episodes": 12,
+      "success_rate": 0.0,
+      "collisions": 0,
+      "off_road": 0,
+      "stagnation": 12,
+      "timeout": 0,
+      "mean_reward": -32.19430880611736,
+      "mean_steps": 194.33333333333334
+    },
+    {
+      "timesteps": 2000,
+      "updates": 1999,
+      "episodes": 12,
+      "success_rate": 0.0,
+      "collisions": 4,
+      "off_road": 0,
+      "stagnation": 8,
+      "timeout": 0,
+      "mean_reward": -56.224966743082724,
+      "mean_steps": 147.25
+    },
+    {
+      "timesteps": 3000,
+      "updates": 2999,
+      "episodes": 12,
+      "success_rate": 0.0,
+      "collisions": 0,
+      "off_road": 5,
+      "stagnation": 7,
+      "timeout": 0,
+      "mean_reward": -64.28965782413393,
+      "mean_steps": 127.58333333333333
+    },
+    {
+      "timesteps": 4000,
+      "updates": 3999,
+      "episodes": 12,
+      "success_rate": 0.0,
+      "collisions": 0,
+      "off_road": 4,
+      "stagnation": 8,
+      "timeout": 0,
+      "mean_reward": -57.829189832194125,
+      "mean_steps": 138.58333333333334
+    },
+    {
+      "timesteps": 5000,
+      "updates": 4999,
+      "episodes": 12,
+      "success_rate": 0.0,
+      "collisions": 0,
+      "off_road": 9,
+      "stagnation": 3,
+      "timeout": 0,
+      "mean_reward": -85.13131901625087,
+      "mean_steps": 67.0
+    },
+    {
+      "timesteps": 6000,
+      "updates": 6000,
+      "episodes": 12,
+      "success_rate": 0.0,
+      "collisions": 0,
+      "off_road": 5,
+      "stagnation": 7,
+      "timeout": 0,
+      "mean_reward": -62.64080103808258,
+      "mean_steps": 186.0
+    }
+  ]
+}
