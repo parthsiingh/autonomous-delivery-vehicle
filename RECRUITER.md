@@ -12,4 +12,3 @@ A* computes a global route while a TD3 policy learns continuous steering and thr
 
 See the [README](README.md) for installation and playback, [published results](artifacts/comparison.json) for the comparison and [development report](DEVELOPMENT_REPORT.md) for implementation details.
 
-[Other projects and technical portfolio](PORTFOLIO.md).
